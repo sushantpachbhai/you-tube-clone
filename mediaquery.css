@@ -1,0 +1,43 @@
+
+@media (max-width: 1288px){
+    .main .sidebar{
+        width: 30vw;
+    }
+    .main .whole-container{
+        width: 70vw;
+    }
+    
+}
+@media (max-width: 810px){
+    .main .sidebar{
+        width: 35vw;
+    }
+    .main .whole-container{
+        width: 65vw;
+    }
+    
+}
+@media (max-width:650px){
+    :is(.search-bar,.speak-icon,.bar-icon){
+        display: none;
+    }
+    .search-bar{
+        visibility: hidden;
+    }
+    .header .navbar .header-center .search-icon{
+        position: absolute;
+        right: 20%;
+        top: 5px;
+        border: none;
+    }
+    .main .sidebar{
+        display: none;
+    }
+    .main .whole-container{
+        width: 94vw;
+        margin-left: 0;
+    }
+    .header{
+        width: 94vw;
+    }
+}

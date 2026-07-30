@@ -1,0 +1,12 @@
+html new tags
+aside
+
+css most rarely use properties
+flex
+scrollbar-width: none
+display: -webkit-box
+-webkit-box-orient: vertical/horizontal
+-webkit-line-clamp:any number how much line is needed
+grid-template-column: repeat(autofill,1fr)
+pointer-event: none
+white-space: nowrap
